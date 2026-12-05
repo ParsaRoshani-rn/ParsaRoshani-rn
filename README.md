@@ -1,29 +1,43 @@
 # Parsa Roshani
 
-**Backend .NET developer** building enterprise web applications with C#, ASP.NET MVC, and SQL Server.
+**Backend .NET Developer** · C# · ASP.NET MVC · SQL Server
 
-I work on **Sajed**, the internal ERP platform at Islamic Azad University. I build and maintain workflows that span the web UI, application services, and database. I’m also pursuing a master’s degree in Computer Engineering, with a Software Engineering focus, at Islamic Azad University, South Tehran Branch.
+I build web applications for workflows that depend on time, roles, and the state of a request. At Islamic Azad University, I work on **Sajed**, an internal ERP platform, from Razor screens and C# services to SQL Server.
 
-[Connect on LinkedIn](https://www.linkedin.com/in/parsa-roshani-b7b417340/)
+[Selected work](#selected-work-at-sajed) · [LinkedIn](https://www.linkedin.com/in/parsa-roshani-b7b417340/)
 
 ## Selected work at Sajed
 
-| Workflow | My contribution |
+### Staff assignments and transfers
+
+Developed the flow from organizational staffing needs to employee applications and review. Added checks for duplicate active postings and rules for when employees can submit renewal requests.
+
+### Meeting scheduling and attendance
+
+Built scheduling and attendance features, including a calendar archive and meeting-minutes uploads. Added date and time validation so attendance changes follow the permitted submission window.
+
+### Payroll reporting and faculty review
+
+Developed payroll views for payments, deductions, and arrears, with reporting by organizational unit. On the faculty incentive workflow, traced filtering and approval issues across the UI and SQL, paying attention to the current stage, organizational unit, and reviewer role.
+
+## Working stack
+
+| Area | Tools and practices |
 | --- | --- |
-| **Staff assignments and transfers** | Developed request and review flows with duplicate-request checks and renewal deadlines. |
-| **Meeting management** | Built scheduling, attendance, and calendar archive features, including validation for submission windows. |
-| **Payroll reporting** | Developed views for payments, deductions, and arrears, with reporting by organizational unit. |
-| **Faculty incentive reviews** | Worked across the UI and SQL layers to investigate filtering and approval issues involving roles, organizational units, and workflow stages. |
+| Backend | C#, ASP.NET MVC 5, .NET Framework |
+| Data | SQL Server, T-SQL, stored procedures, Dapper |
+| Web UI | Razor, JavaScript, jQuery, AJAX, HTML, CSS, Bootstrap |
+| Development workflow | Git, TFS, Jira, AI-assisted debugging and code review, and verification of generated suggestions |
 
-Sajed is an internal application. These summaries describe my contributions without exposing internal code or data.
+## Education and current focus
 
-## Tools I use
+**Master’s student in Computer Engineering** (Software Engineering) at Islamic Azad University, South Tehran Branch. I’m expanding my .NET Framework experience with **ASP.NET Core and automated testing**.
 
-- **Backend:** C#, ASP.NET MVC 5, .NET Framework
-- **Data:** SQL Server, T-SQL, stored procedures, Dapper
-- **Web:** Razor, JavaScript, jQuery, AJAX, HTML, CSS, Bootstrap
-- **Development:** Git, TFS, Jira, and AI-assisted code review, debugging, and test planning
+<details>
+<summary>معرفی کوتاه به فارسی</summary>
+<div dir="rtl">
 
-## Currently learning
+من پارسا روشنی، توسعه‌دهنده بک‌اند دات‌نت و دانشجوی کارشناسی ارشد مهندسی کامپیوتر، گرایش نرم‌افزار، در دانشگاه آزاد اسلامی واحد تهران جنوب هستم. در سامانه ساجد روی گردش‌کارهای مأموریت و انتقال، مدیریت جلسات، گزارش‌های حقوق و دستمزد و بررسی درخواست‌های پایه تشویقی کار می‌کنم. بخشی از کارم ردیابی خطا و پیاده‌سازی قواعد کسب‌وکار از رابط وب و سرویس‌های C# تا SQL Server است.
 
-I’m building on my .NET Framework experience with **modern .NET and ASP.NET Core**, and practicing **automated testing** along the way.
+</div>
+</details>
